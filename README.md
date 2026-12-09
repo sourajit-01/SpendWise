@@ -1,7 +1,7 @@
 <h1 align="center">💰 SpendWise</h1>
 
 <p align="center">
-  <a href="https://github.com/sourajit-01/SpendWise/releases"><img alt="Android releases" src="https://img.shields.io/badge/Android-Releases-34A853?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
+  <a href="https://github.com/sourajit-01/SpendWise/releases/download/v1.0.0/SpendWise.apk"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-34A853?style=for-the-badge&amp;logo=android&amp;logoColor=white"></a>
   <img alt="Version" src="https://img.shields.io/badge/Version-1.0.0-blue?style=for-the-badge">
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
   <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white">
@@ -105,7 +105,9 @@ SpendWise uses Flutter's **Material 3** design system with:
 
 ## 📲 Android APK
 
-Visit [GitHub Releases](https://github.com/sourajit-01/SpendWise/releases) for published Android APKs. The initial release is intended for testing.
+[**Download SpendWise APK**](https://github.com/sourajit-01/SpendWise/releases/download/v1.0.0/SpendWise.apk) · [GitHub Releases](https://github.com/sourajit-01/SpendWise/releases)
+
+This is a debug-signed Android testing release.
 
 ## 💻 Run locally
 
